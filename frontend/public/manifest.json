@@ -1,0 +1,8 @@
+{
+  "short_name": "Apna Store",
+  "name": "Apna Store – Your Store. Your Control.",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#16a34a",
+  "background_color": "#ffffff"
+}

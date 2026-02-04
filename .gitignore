@@ -1,0 +1,12 @@
+# dependencies
+node_modules/
+backend/node_modules/
+
+# environment variables
+.env
+backend/.env
+
+# generated files
+backend/invoices/
+dist/
+build/
